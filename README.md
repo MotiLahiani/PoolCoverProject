@@ -1,154 +1,232 @@
+
+![Status](https://img.shields.io/badge/Status-In%20Progress-blue)
+
+![Research](https://img.shields.io/badge/Research-Started-orange)
+
+![DIY](https://img.shields.io/badge/DIY-First-success)
+
+![Location](https://img.shields.io/badge/Israel-Suppliers-blue)
+
 # Pool Cover Project
 
-> Design and build a safe, durable, lightweight and practical movable pool cover system that transforms a swimming pool into usable outdoor living space.
+Designing and building a safe, DIY-friendly and cost-effective swimming pool cover system that transforms a swimming pool into usable outdoor space.
+
+> [!IMPORTANT]
+> This repository documents the complete engineering process, not only the final solution.
+>
+> Every important decision is researched, compared and documented before implementation.
 
 ---
 
-## Project Status
+# Mission
 
-| Item | Status |
-|------|--------|
-| Project Phase | Sprint 1 - Initialization |
-| Current Status | 🟢 Active |
-| Repository Version | v0.1 |
-| Technical Lead | ChatGPT |
-| Project Owner | Moti Lahiani |
+Design the best-value pool cover system that:
 
----
+* Maximizes safety.
+* Creates additional usable outdoor space.
+* Can be built mostly as a DIY project.
+* Uses components that are available in Israel whenever possible.
+* Allows future upgrades without major redesign.
 
-# Project Vision
-
-Design the best possible pool cover system by balancing:
-
-- Safety
-- Usability
-- Cost
-- Simplicity
-- Maintainability
-- Aesthetics
-- Availability of materials in Israel
-
-The goal is **not** to copy an existing product.
-
-The goal is to engineer the best solution for this specific swimming pool.
+This project focuses on engineering, research and documentation before construction begins.
 
 ---
 
-# Success Criteria
+# Current Project Status
 
-The final system should:
-
-- Be safe for children.
-- Support multiple adults.
-- Be easy for one person to operate.
-- Require minimal maintenance.
-- Be based primarily on components available in Israel.
-- Have a service life of approximately 20 years.
-- Be aesthetically pleasing.
-- Allow future upgrades.
-
----
-
-# Project Roadmap
-
-## Sprint 1
-Project Initialization
-
-- [ ] Project Charter
-- [ ] Requirements
-- [ ] Site Survey
-- [ ] Assumptions
-- [ ] Open Questions
-- [ ] Decision Log
+| Phase               | Status         |
+| ------------------- | -------------- |
+| Project Definition  | ✅ Completed    |
+| Requirements        | 🔄 In Progress |
+| Technology Research | ⏳ Planned      |
+| Concept Selection   | ⏳ Planned      |
+| Engineering Design  | ⏳ Planned      |
+| Cost Analysis       | ⏳ Planned      |
+| Build Planning      | ⏳ Planned      |
+| Construction        | ⏳ Not Started  |
 
 ---
 
-## Sprint 2
-Global Research
+# Project Goals
 
-Research:
+## Functional Goals
 
-- Existing products
-- Commercial solutions
-- Patents
-- DIY projects
-- Israeli suppliers
-- Materials
-- Motion systems
+* Cover the entire pool safely.
+* Allow children to safely use the area when the pool is closed.
+* Support multiple adults standing or sitting on the cover.
+* Be easy to open and close.
+* Require minimal maintenance.
+* Look clean and modern.
 
----
+## Engineering Goals
 
-## Sprint 3
+* Keep the structure as light as possible.
+* Maximize strength while minimizing weight.
+* Use materials that are available in Israel whenever practical.
+* Design for long-term durability.
+* Keep future automation possible.
 
-Concept Selection
+## Financial Goals
 
----
-
-## Sprint 4
-
-Engineering Design
-
----
-
-## Sprint 5
-
-Detailed Design
+* Maximize value, not features.
+* Evaluate multiple solutions before making decisions.
+* Consider premium solutions only if they provide significant benefits.
 
 ---
 
-## Sprint 6
+# Engineering Principles
 
-Prototype / Build
+The project follows these principles:
+
+* Research before design.
+* Compare multiple alternatives.
+* Document every important decision.
+* Prefer evidence over assumptions.
+* Prefer value over perfection.
+* Design for future upgrades.
+* DIY whenever practical.
+
+See:
+
+`docs/00_Project/Project_Principles.md`
 
 ---
 
 # Repository Structure
 
-```
+```text
 docs/
+    00_Project/
+    01_Requirements/
+    02_Site/
+    03_Research/
+    04_Concepts/
+    05_Engineering/
+    06_Decisions/
+    07_Cost/
+    08_Build/
+    09_Final/
+    99_Archive/
+
+templates/
+
 images/
+
 drawings/
+
 calculations/
+
 suppliers/
+
 references/
 ```
 
 ---
 
-# Design Principles
+# Documentation Workflow
 
-This project follows several engineering principles:
+Every engineering topic follows the same workflow:
 
-- Requirements first
-- Data-driven decisions
-- Traceability
-- Living documentation
-- Version controlled
-- Safety before cost
-- Simplicity whenever possible
-
----
-
-# Supplier Policy
-
-Priority order:
-
-1. Israeli suppliers
-2. International suppliers (only if economically justified)
-3. Reference-only suppliers (research purposes)
+```text
+Research
+    ↓
+Alternatives
+    ↓
+Comparison
+    ↓
+Decision
+    ↓
+Suppliers
+    ↓
+Cost
+    ↓
+Implementation
+```
 
 ---
 
-# Current Focus
+# Research Method
 
-Sprint 1
+Each researched solution should include:
 
-Project initialization.
+* Overview
+* How it works
+* Advantages
+* Disadvantages
+* Real products
+* Photos
+* Videos
+* Israeli suppliers
+* International suppliers (only if beneficial)
+* Estimated cost
+* DIY difficulty
+* Required tools
+* Fit for this project
+* Lessons learned
 
-No engineering decisions have been made yet.
+---
+
+# Decision Process
+
+No engineering decision is accepted until it has been:
+
+* Researched
+* Compared
+* Cost evaluated
+* Reviewed
+
+---
+
+# Future Vision
+
+The initial system should be designed so future upgrades remain possible.
+
+Examples:
+
+* Motorized opening
+* Electric winch
+* Remote control
+* Smart sensors
+* Automation
+
+---
+
+# Project Deliverables
+
+At the end of the project this repository should contain:
+
+* Complete requirements
+* Engineering research
+* Design concepts
+* Engineering calculations
+* Material selection
+* Supplier list
+* Cost estimation
+* Manufacturing drawings
+* Build instructions
+* Lessons learned
 
 ---
 
 # License
 
 Private project.
+
+Copyright © Moti Lahiani.
+
+
+Sprint 1  ✅ Project Definition
+
+Sprint 2  🔄 Technology Research
+
+Sprint 3  ⏳ Concept Selection
+
+Sprint 4  ⏳ Engineering Design
+
+Sprint 5  ⏳ Cost Optimization
+
+Sprint 6  ⏳ Prototype
+
+Sprint 7  ⏳ Final Design
+
+Sprint 8  ⏳ Construction
